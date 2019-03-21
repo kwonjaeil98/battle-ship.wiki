@@ -1,5 +1,5 @@
 Intro Screen:
-![IntroScreen.png](https://imgur.com/a/vJ59rJM)
+![IntroScreen](https://user-images.githubusercontent.com/48538248/54736541-b5c76c80-4bff-11e9-844b-02f153746508.png)
 This is just a simple image that will be the first thing to load when the game is launched. Pressing any key will move onto the main menu.
 
 Main Menu:
