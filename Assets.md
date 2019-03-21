@@ -12,6 +12,7 @@
 ### Buttons
 
 # Audio
+### Chiptune Sound Effects
 ### Bomb sounds
 ### Miss sounds
 ### Background music
