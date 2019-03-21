@@ -7,10 +7,10 @@ As Battleships is a classic game that everybody knows and loves, we aren't messi
 We'll be building **Battleships: The Video Game** primarily for PC so all our design choices will reflect that platform. We are designing our [[UI]] to best be utilised when playing on PC.
 
 ## Style ##
-For our take on Battleships, we'll be doing it in X style and genre. For that we will need to develop our own [[assets]].
+For our take on Battleships, we'll be doing it in a retro 8-bit style to evoke nostalgia. For that we will need to develop our own [[assets]] such as 8-bit ships and explosions.
 
 ### Visuals ###
-We'll be doing X visuals
+We will be making all our art in retro 2D 8-bit style, so all the art will evoke memories of old arcade games from the 80s.
 
 ### Audio ###
-We'll be doing X audio
+We will need chiptune sound effects and perhaps a boppy soundtrack behind the gameplay too.
