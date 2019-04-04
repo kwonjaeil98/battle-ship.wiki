@@ -27,3 +27,5 @@
 
 * **The first play to sink all of their opponent’s ships is the winner.**
    - A banner stating “Player 1 has won!” for example will cover the middle of the screen. Pressing Enter will start a new game.
+
+### [[Extension Ideas]]
