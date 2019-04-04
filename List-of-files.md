@@ -1,10 +1,27 @@
-DeploymentController.vb
-DiscoveryController.vb
-EndingGameController.vb
-GameController.vb
-GameLogic.vb
-GameResources.vb
-GameState.vb
-HighScoreController.vb
-MenuController.vb
-UtilityFunctions.vb
+* DeploymentController.vb
+* DiscoveryController.vb
+* EndingGameController.vb
+* GameController.vb
+* GameLogic.vb
+* GameResources.vb
+* GameState.vb
+* HighScoreController.vb
+* MenuController.vb
+* UtilityFunctions.vb
+* ./Model
+  * AIHardPlayer.vb
+  * AIMediumPlayer.vb
+  * AIOption.vb
+  * AIPlayer.vb
+  * AttackResult.vb
+  * BattleShipsGame.vb
+  * Direction.vb
+  * ISeaGrid.vb
+  * Player.vb
+  * ResultOfAttack.vb
+  * SeaGrid.vb
+  * SeaGridAdapter.vb
+  * Ship.vb
+  * ShipName.vb
+  * Tile.vb
+  * TileView.vb
