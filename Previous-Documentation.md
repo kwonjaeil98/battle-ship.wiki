@@ -1,0 +1,1 @@
+[PreviousDocumentation.pdf](https://github.com/kwonjaeil98/battle-ship/blob/a47833dd039ba5d6bb0ea40a0dbf5d0146e2b981/VB/Resources/files/PreviousDocumentation.pdf)
